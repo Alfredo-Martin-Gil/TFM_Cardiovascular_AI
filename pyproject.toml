@@ -1,0 +1,8 @@
+[project]
+name = "cardiovascular-ai-methodology"
+version = "0.1.0"
+description = "Leakage-controlled cardiovascular ML re-analysis"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
